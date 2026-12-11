@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bazzly": {
+      "type": "http",
+      "url": "https://api.bazzly.ai/mcp/connect"
+    }
+  }
+}

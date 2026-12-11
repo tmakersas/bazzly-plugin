@@ -1,0 +1,19 @@
+{
+  "name": "bazzly",
+  "owner": {
+    "name": "Bazzly",
+    "email": "support@bazzly.ai"
+  },
+  "metadata": {
+    "description": "The Bazzly plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "bazzly",
+      "source": "./",
+      "description": "Do Reddit marketing from your coding agent with Bazzly's hosted MCP server: find the threads where people ask for a product like yours, research subreddits and their rules, draft replies in your brand voice, track leads, and see what Reddit brings you each week. Sign in with your Bazzly account on first connect.",
+      "category": "productivity",
+      "homepage": "https://www.bazzly.ai"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "bazzly",
+  "version": "1.0.0",
+  "description": "Do Reddit marketing from your coding agent with Bazzly's hosted MCP server: find the threads where people ask for a product like yours, research subreddits and their rules, draft replies in your brand voice, track leads, and see what Reddit brings you each week. Sign in with your Bazzly account on first connect.",
+  "author": {
+    "name": "Bazzly",
+    "email": "support@bazzly.ai",
+    "url": "https://www.bazzly.ai"
+  },
+  "homepage": "https://www.bazzly.ai/mcp",
+  "repository": "https://github.com/tmakersas/bazzly-plugin",
+  "license": "MIT",
+  "keywords": [
+    "bazzly",
+    "reddit",
+    "reddit marketing",
+    "subreddits",
+    "leads",
+    "community",
+    "growth",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Bazzly",
+    "shortDescription": "Find and answer Reddit threads",
+    "developerName": "Bazzly",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Show me today's best Reddit threads to answer for my product.",
+      "Which Reddit threads about my category rank on Google right now?",
+      "Draft a helpful reply to the top thread and show it to me before queuing it."
+    ],
+    "websiteURL": "https://www.bazzly.ai",
+    "longDescription": "Bazzly gives Codex your Reddit marketing through the hosted Bazzly MCP server. Find the threads where people ask for a product like yours, scored by fit and including threads that rank on Google, read them in full, draft replies in your brand voice, follow leads, and see what Reddit brought in.\n\nSign in with your Bazzly account through OAuth. Nothing is posted on Reddit without a reply you approved.",
+    "privacyPolicyURL": "https://www.bazzly.ai/privacy",
+    "termsOfServiceURL": "https://www.bazzly.ai/terms",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "supportURL": "https://www.bazzly.ai/help"
+  }
+}

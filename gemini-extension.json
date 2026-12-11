@@ -1,0 +1,11 @@
+{
+  "name": "bazzly",
+  "version": "1.0.0",
+  "description": "Find Reddit threads where people ask for a product like yours, draft replies in your brand voice and follow leads, with Bazzly.",
+  "contextFileName": "skills/bazzly/SKILL.md",
+  "mcpServers": {
+    "bazzly": {
+      "httpUrl": "https://api.bazzly.ai/mcp/connect"
+    }
+  }
+}
